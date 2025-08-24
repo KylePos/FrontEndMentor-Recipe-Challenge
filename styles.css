@@ -1,0 +1,161 @@
+
+/* ___________________________________________________ */
+/* colours */
+
+:root{
+    --white: hsl(0, 0%, 100%);
+
+    --stone_100: hsl(30, 54%, 90%);
+    --stone_150: hsl(30, 18%, 87%);
+    --stone_600: hsl(30, 10%, 34%);
+    --stone_900: hsl(24, 5%, 18%);
+    
+
+    --brown_800: hsl(14, 45%, 36%);
+
+    --rose_800: hsl(332, 51%, 32%);
+    --rose_900: hsl(330, 100%, 98%);
+
+    
+}
+
+/* ___________________________________________________ */
+/* helper / globals classes */
+
+*{
+    box-sizing: border-box;
+}
+
+.font_young_400 {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--stone_900);
+}
+
+.li_purple::marker{
+    color: var(--rose_800);
+}
+
+.li_brown::marker{
+    color: var(--brown_800);
+}
+
+/* font headings and colour */
+.font_headings{
+    color: var(--brown_800);
+    font-family: "Young Serif", serif;
+}
+
+.label{
+    color: var(--stone_600);
+    font-family: "Outfit", sans-serif;
+}
+
+.value{
+    color: var(--brown_800);
+    font-weight: 800;
+    text-align: middle;
+    font-family: "Outfit", sans-serif;
+}
+
+hr{
+    background-color: var(--stone_150);
+    height: 0.1rem;
+    border: none;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+li{
+    font-family: "Outfit", sans-serif;
+    color: var(--stone_600);
+    margin-left: 1rem;
+    margin-bottom: 0.5rem;
+    padding-left: 1rem;
+}
+
+ol{
+    padding: 0;
+}
+
+/* ___________________________________________________ */
+/* end of helper / globals classes */
+
+img{
+    width: 100%;
+    border-radius: 0.75rem;
+}
+
+/* background to dissapear on moblie */
+body{
+    background-color: var(--stone_100);
+    display: flex;
+    justify-content: center;
+}
+
+.main_wrapper{
+    background-color: var(--white);
+    width: 45.625rem;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-top:6rem;
+    margin-bottom:6rem; 
+}
+
+.font_outfit_400{
+    font-family: "Outfit", sans-serif;
+    color: var(--stone_600);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.header_wrapper{
+    background-color: var(--rose_900);
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.header_wrapper h4{
+    color: var(--rose_800);
+    font-family: "Outfit", sans-serif;
+    margin: 0;
+    margin-bottom: 1rem;
+    margin-top: 0.5rem;
+}
+
+.nutrition_wrapper{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.nutrition_wrapper td{
+    
+    padding: 0.75rem;
+    border-bottom: 0.1rem solid var(--stone_150);
+}
+
+/* Media / responsive design 375px */
+/* ___________________________________________________ */
+
+@media (max-width: 375px){
+    img{
+        border-radius: 0; 
+    }
+}
+
+@media (max-width: 375px){
+    .main_wrapper{
+        border-radius: 0;
+        margin-top: 0;
+        margin-bottom: 0;
+        padding-top: 0;
+        
+    }
+}
+
+@media (max-width: 375px){
+    body{
+        background-color: white;
+    }
+}
